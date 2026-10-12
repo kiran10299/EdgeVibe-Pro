@@ -1,6 +1,7 @@
 # 📡 EdgeVibe-Pro — Industrial Multi-Sensor Edge DAQ & Predictive Condition Monitoring Engine
 
 <p align="left">
+  <a href="https://github.com/kiran10299/EdgeVibe-Pro/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/kiran10299/EdgeVibe-Pro/ci.yml?branch=master&style=for-the-badge&logo=github-actions&logoColor=white&label=CI%20Pipeline" alt="CI Pipeline" /></a>
   <a href="https://python.org"><img src="https://img.shields.io/badge/Python-3.9+-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python 3.9+" /></a>
   <a href="https://www.iso.org/standard/43209.html"><img src="https://img.shields.io/badge/Standard-ISO%2010816--3%20Vibration-0284c7?style=for-the-badge" alt="ISO 10816-3" /></a>
   <a href="https://modbus.org"><img src="https://img.shields.io/badge/Gateway-Modbus%20TCP%20%2F%20SCADA-ea580c?style=for-the-badge" alt="Modbus TCP" /></a>
