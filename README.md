@@ -7,9 +7,12 @@
   <a href="https://modbus.org"><img src="https://img.shields.io/badge/Gateway-Modbus%20TCP%20%2F%20SCADA-ea580c?style=for-the-badge" alt="Modbus TCP" /></a>
   <a href="https://pytest.org"><img src="https://img.shields.io/badge/Tests-5%2F5%20Passing-10b981?style=for-the-badge&logo=pytest&logoColor=white" alt="Pytest Passing" /></a>
   <a href="https://opensource.org/licenses/MIT"><img src="https://img.shields.io/badge/License-MIT-f59e0b?style=for-the-badge" alt="MIT License" /></a>
+  <a href="https://kiran10299.github.io/edgevibe.html"><img src="https://img.shields.io/badge/Live%20Browser%20Lab-FFT%20%2B%20Waterfall-38bdf8?style=for-the-badge" alt="Live Browser Lab" /></a>
 </p>
 
 An enterprise-grade **Industrial Edge Data Acquisition (DAQ) and Condition Monitoring Platform** designed for high-speed rotating machinery, tribological test benches, and predictive maintenance. Compliant with **ISO 10816-3** vibration severity standards.
+
+> **Interactive Browser Edition:** Inspect live 512-pt Radix-2 FFTs, Inferno waterfall spectrograms, Modbus registers, and opt-in Mic FFT right in your browser at **[kiran10299.github.io/edgevibe.html](https://kiran10299.github.io/edgevibe.html)**.
 
 ---
 
