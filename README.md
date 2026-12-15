@@ -8,11 +8,13 @@
   <a href="https://pytest.org"><img src="https://img.shields.io/badge/Tests-5%2F5%20Passing-10b981?style=for-the-badge&logo=pytest&logoColor=white" alt="Pytest Passing" /></a>
   <a href="https://opensource.org/licenses/MIT"><img src="https://img.shields.io/badge/License-MIT-f59e0b?style=for-the-badge" alt="MIT License" /></a>
   <a href="https://kiran10299.github.io/edgevibe.html"><img src="https://img.shields.io/badge/Live%20Browser%20Lab-FFT%20%2B%20Waterfall-38bdf8?style=for-the-badge" alt="Live Browser Lab" /></a>
+  <a href="https://kiran10299.github.io/labs.html"><img src="https://img.shields.io/badge/Interactive%20Suite-14%20Browser%20Labs-818cf8?style=for-the-badge" alt="14 Browser Labs" /></a>
+  <a href="https://kiran10299.github.io/resume.html"><img src="https://img.shields.io/badge/Portfolio%20%26%20Resume-Kiran%20Shivakumar-10b981?style=for-the-badge" alt="Resume" /></a>
 </p>
 
 An enterprise-grade **Industrial Edge Data Acquisition (DAQ) and Condition Monitoring Platform** designed for high-speed rotating machinery, tribological test benches, and predictive maintenance. Compliant with **ISO 10816-3** vibration severity standards.
 
-> **Interactive Browser Edition:** Inspect live 512-pt Radix-2 FFTs, Inferno waterfall spectrograms, Modbus registers, and opt-in Mic FFT right in your browser at **[kiran10299.github.io/edgevibe.html](https://kiran10299.github.io/edgevibe.html)**.
+> **Interactive Browser Edition:** Inspect live 512-pt Radix-2 FFTs, Inferno waterfall spectrograms, Modbus registers, and opt-in Live Mic FFT right in your browser at **[kiran10299.github.io/edgevibe.html](https://kiran10299.github.io/edgevibe.html)** — or explore all **[14 Engineering Labs](https://kiran10299.github.io/labs.html)** & **[Executive Portfolio](https://kiran10299.github.io/)**.
 
 ---
 
@@ -74,7 +76,7 @@ graph TD
         ISO --> ALARM["AlarmManager (Hysteresis & Relay Interlock)"]
     end
 
-    subgraph "Industrial Industrial Gateway & Storage"
+    subgraph "Industrial Gateway & Storage"
         ALARM --> MODBUS["Modbus Holding Registers (PLC / SCADA 40001-40008)"]
         ALARM --> DB[("SQLite Time-Series Database")]
     end
@@ -173,5 +175,7 @@ EdgeVibe-Pro/
 **Kiran Shivakumar**  
 *Application Engineer | LabVIEW, Test & Measurement & Robotics*  
 * 🌐 **Portfolio Website:** [kiran10299.github.io](https://kiran10299.github.io)  
+* 🧪 **14 Interactive Engineering Labs:** [kiran10299.github.io/labs.html](https://kiran10299.github.io/labs.html)  
+* 📄 **2-Page Print-Ready Resume:** [kiran10299.github.io/resume.html](https://kiran10299.github.io/resume.html)  
 * 💼 **LinkedIn:** [linkedin.com/in/kiranshivakumar](https://www.linkedin.com/in/kiranshivakumar)  
 * 🐙 **GitHub:** [@kiran10299](https://github.com/kiran10299)
