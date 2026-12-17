@@ -15,7 +15,7 @@
 An enterprise-grade **Industrial Edge Data Acquisition (DAQ) and Condition Monitoring Platform** designed for high-speed rotating machinery, tribological test benches, and predictive maintenance. Compliant with **ISO 10816-3** vibration severity standards.
 
 > **Interactive Browser Edition:** Inspect live 512-pt Radix-2 FFTs, Inferno waterfall spectrograms, Modbus registers (`40001–40008`), A4 ISO audits, and opt-in Live Mic FFT right in your browser at **[kiran10299.github.io/edgevibe.html](https://kiran10299.github.io/edgevibe.html)**.  
-> **Companion Labs:** [NI `.tdms` & Big-CSV Scope](https://kiran10299.github.io/tdms-plotter.html) · [FX5U 5 kV PLC Interlock Lab](https://kiran10299.github.io/plc-ladder.html) · [Recruiter JD Proof Matcher](https://kiran10299.github.io/?fit=1)
+> **Companion Labs:** [NI `.tdms` & Big-CSV Scope](https://kiran10299.github.io/tdms-plotter.html) · [FX5U 5 kV PLC Interlock Lab](https://kiran10299.github.io/plc-ladder.html) · [3-Bay HIL + WebSerial Bench](https://kiran10299.github.io/hil-rack.html) · [HIL/WebSerial Case Study](https://kiran10299.github.io/blog-3d-hil-ate-voice-bus.html) · [Recruiter JD Match & Architecture Defense](https://kiran10299.github.io/#recruiterStudio)
 
 ---
 
